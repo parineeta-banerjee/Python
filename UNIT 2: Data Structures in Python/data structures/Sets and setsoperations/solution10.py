@@ -1,0 +1,10 @@
+# 10. Checking Disjoint Sets
+# Problem: Write a program that checks whether two sets have any elements in common using isdisjoint().
+
+a = {1, 2, 3}
+b = {4, 5, 6}
+
+if a.isdisjoint(b):
+    print("No common elements")
+else:
+    print("Sets have common elements")
