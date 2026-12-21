@@ -1,0 +1,9 @@
+# Write a program to count the number of digitd in a given number.
+
+n=int(input("Enter a number:"))
+sum=0
+while n>0:
+    digit=n%10
+    sum=sum+digit
+    n=n//10
+    print("sum of digit is",sum)
